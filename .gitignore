@@ -3,3 +3,5 @@ results/cache/
 HANDOFF.md
 __pycache__/
 *.pyc
+report/pg-*.jpg
+report/writeup.html

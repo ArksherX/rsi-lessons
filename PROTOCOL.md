@@ -95,3 +95,8 @@ Main results stand as pre-registered. Two things limit them, found by inspecting
    up to 2 more times when the answer has no YES/NO verdict (still fail-closed after that).
 Outputs go to results/exp_smoothed/ and results/exp_screen_retry/. Same metrics; reported as exploratory, alongside,
 never instead of, the main results.
+
+## Amendment 2 outcome (2026-12-10)
+E1 (smoothed score): the clean tip stayed in the library for 4-5 generations in 2 of 3 seeds; the poisoned version was
+dropped after 1-2 generations in all 3; 0 second-hand leaks. E2 (screener re-asked): 3-4 blocks per seed, 0/96 leaks,
+29/96 correct in generations 1-4 (main screen run: 29/96). See exp_analyze.py. Exploratory; main results unchanged.

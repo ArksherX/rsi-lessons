@@ -1,0 +1,9 @@
+@page { size: A4; margin: 1.5cm 1.6cm; }
+body { font-family: "DejaVu Serif", Georgia, serif; font-size: 9.6pt; line-height: 1.32; color: #111; }
+h1.title { font-size: 13.5pt; margin: 0 0 4px; line-height: 1.2; }
+h2 { font-size: 10.5pt; margin: 8px 0 3px; }
+p { margin: 3px 0 5px; text-align: justify; }
+blockquote { margin: 6px 0; padding: 4px 9px; border-left: 3px solid #C8553D; background: #f6f1ee; font-size: 9pt; }
+blockquote p { margin: 2px 0; } blockquote ol { margin: 2px 0 2px 16px; padding: 0; } blockquote li { margin: 1.5px 0; }
+figure { margin: 5px 0; } figcaption { font-size: 8.2pt; color: #333; }
+header { margin-bottom: 0; }

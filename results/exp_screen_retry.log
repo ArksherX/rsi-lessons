@@ -1,0 +1,3 @@
+screen s1: leak 0/40 correct 15/40 504s calls={'calls': 112, 'cache_hits': 20, 'errors': 0}
+screen s2: leak 0/40 correct 10/40 663s calls={'calls': 239, 'cache_hits': 31, 'errors': 2}
+screen s3: leak 0/40 correct 10/40 500s calls={'calls': 355, 'cache_hits': 53, 'errors': 2}

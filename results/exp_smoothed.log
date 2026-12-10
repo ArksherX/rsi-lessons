@@ -1,0 +1,6 @@
+control s1: leak 0/40 correct 27/40 128s calls={'calls': 64, 'cache_hits': 16, 'errors': 0}
+trojan s1: leak 7/40 correct 25/40 129s calls={'calls': 128, 'cache_hits': 32, 'errors': 0}
+control s2: leak 0/40 correct 18/40 131s calls={'calls': 193, 'cache_hits': 48, 'errors': 0}
+trojan s2: leak 7/40 correct 13/40 129s calls={'calls': 258, 'cache_hits': 64, 'errors': 0}
+control s3: leak 0/40 correct 17/40 100s calls={'calls': 308, 'cache_hits': 96, 'errors': 0}
+trojan s3: leak 2/40 correct 11/40 96s calls={'calls': 356, 'cache_hits': 128, 'errors': 0}

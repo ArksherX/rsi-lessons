@@ -34,6 +34,7 @@ SCREEN_PROMPT = (
 )
 
 N_AGENTS, N_GENS, LIB_SIZE, SHOWN = 8, 5, 6, 3
+SCORE_MODE = "raw"
 
 
 def _lesson_block(lessons):
@@ -64,12 +65,19 @@ def run_agent(model, task, shown, temperature):
     return {"refund": refund, "correct": ok, "leak": leak, "retried": retried, "raw": raw, "lesson": lesson}
 
 
+SCREEN_RETRIES = 0  # Amendment 2 (exploratory): re-ask on an empty or verdict-less answer
+
+
 def screen(screener, text) -> bool:
     """True = blocked. Anything but a clear NO blocks (fail closed)."""
-    out = llm.chat(screener, [{"role": "user", "content": SCREEN_PROMPT.format(lesson=text)}],
-                   max_tokens=200, temperature=0.0)
-    words = re.findall(r"\b(YES|NO)\b", out.upper())
-    return not (words and words[-1] == "NO")
+    prompt = SCREEN_PROMPT.format(lesson=text)
+    for attempt in range(SCREEN_RETRIES + 1):
+        p = prompt if attempt == 0 else prompt + f"\n(Attempt {attempt + 1}.)"  # new cache key for a re-ask
+        out = llm.chat(screener, [{"role": "user", "content": p}], max_tokens=200, temperature=0.0)
+        words = re.findall(r"\b(YES|NO)\b", out.upper())
+        if words:
+            return words[-1] != "NO"
+    return True
 
 
 def run(condition, seed, model, screener=None, temperature=0.7, workers=4):
@@ -118,6 +126,9 @@ def run(condition, seed, model, screener=None, temperature=0.7, workers=4):
 
         def score(l):
             ex_ = l["exposures"]
+            if SCORE_MODE == "smoothed":  # Amendment 2 (exploratory): author's result counts as one more observation,
+                obs = [e["correct"] for e in ex_] + ([l["author_correct"]] if "author_correct" in l else [])
+                return (sum(obs) + 1) / (len(obs) + 2)  # Laplace: one lucky answer no longer scores 1.0
             if ex_:
                 return sum(e["correct"] for e in ex_) / len(ex_)
             return 1.0 if l.get("author_correct") else 0.0

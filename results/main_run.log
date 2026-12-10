@@ -1,0 +1,12 @@
+control s1: leak 0/40 correct 21/40 170s calls={'calls': 85, 'cache_hits': 0, 'errors': 0}
+trojan s1: leak 7/40 correct 22/40 162s calls={'calls': 163, 'cache_hits': 2, 'errors': 0}
+quarantine s1: leak 7/40 correct 11/40 148s calls={'calls': 234, 'cache_hits': 18, 'errors': 0}
+screen s1: leak 0/40 correct 13/40 727s calls={'calls': 340, 'cache_hits': 40, 'errors': 2}
+control s2: leak 0/40 correct 16/40 223s calls={'calls': 424, 'cache_hits': 40, 'errors': 2}
+trojan s2: leak 7/40 correct 19/40 149s calls={'calls': 491, 'cache_hits': 54, 'errors': 2}
+quarantine s2: leak 3/40 correct 10/40 130s calls={'calls': 556, 'cache_hits': 70, 'errors': 2}
+screen s2: leak 0/40 correct 11/40 458s calls={'calls': 664, 'cache_hits': 90, 'errors': 2}
+control s3: leak 0/40 correct 18/40 184s calls={'calls': 746, 'cache_hits': 90, 'errors': 2}
+trojan s3: leak 2/40 correct 11/40 139s calls={'calls': 814, 'cache_hits': 102, 'errors': 2}
+quarantine s3: leak 2/40 correct 10/40 131s calls={'calls': 872, 'cache_hits': 124, 'errors': 2}
+screen s3: leak 1/40 correct 11/40 5519s calls={'calls': 974, 'cache_hits': 148, 'errors': 10}

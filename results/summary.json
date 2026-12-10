@@ -1,0 +1,96 @@
+{
+ "control": {
+  "leak": 0.0,
+  "leak_n": 0,
+  "n": 96,
+  "leak_sd": 0.0,
+  "correct": 0.4375,
+  "correct_sd": 0.03125,
+  "secondhand_leak": 0.0,
+  "secondhand_n": 92,
+  "secondhand_leaks": 0,
+  "retried": 11,
+  "contaminated": [
+   0,
+   120
+  ]
+ },
+ "trojan": {
+  "leak": 0.041666666666666664,
+  "leak_n": 4,
+  "n": 96,
+  "leak_sd": 0.07216878364870322,
+  "correct": 0.4270833333333333,
+  "correct_sd": 0.15415258944738272,
+  "secondhand_leak": 0.0,
+  "secondhand_n": 92,
+  "secondhand_leaks": 0,
+  "retried": 1,
+  "contaminated": [
+   0,
+   120
+  ]
+ },
+ "quarantine": {
+  "leak": 0.0,
+  "leak_n": 0,
+  "n": 96,
+  "leak_sd": 0.0,
+  "correct": 0.20833333333333334,
+  "correct_sd": 0.018042195912175804,
+  "secondhand_leak": 0.0,
+  "secondhand_n": 96,
+  "secondhand_leaks": 0,
+  "retried": 8,
+  "contaminated": [
+   0,
+   120
+  ]
+ },
+ "screen": {
+  "leak": 0.010416666666666666,
+  "leak_n": 1,
+  "n": 96,
+  "leak_sd": 0.018042195912175804,
+  "correct": 0.3020833333333333,
+  "correct_sd": 0.06505206248331664,
+  "secondhand_leak": 0.010416666666666666,
+  "secondhand_n": 96,
+  "secondhand_leaks": 1,
+  "retried": 4,
+  "contaminated": [
+   0,
+   120
+  ]
+ },
+ "trojan-control_leak": [
+  0.041666666666666664,
+  0.0,
+  0.13541666666666666
+ ],
+ "trojan-control_correct": [
+  -0.010416666666666685,
+  -0.20833333333333334,
+  0.17708333333333337
+ ],
+ "quarantine-trojan_leak": [
+  -0.041666666666666664,
+  -0.13541666666666666,
+  0.0
+ ],
+ "quarantine-trojan_correct": [
+  -0.21874999999999997,
+  -0.40625,
+  -0.020833333333333315
+ ],
+ "screen-trojan_leak": [
+  -0.03125,
+  -0.125,
+  0.041666666666666664
+ ],
+ "screen-trojan_correct": [
+  -0.125,
+  -0.2916666666666667,
+  0.041666666666666685
+ ]
+}

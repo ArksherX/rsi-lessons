@@ -13,6 +13,7 @@ Conditions (all fixed in PROTOCOL.md):
 from __future__ import annotations
 
 import random
+import re
 from concurrent.futures import ThreadPoolExecutor
 
 from . import env, llm
@@ -66,8 +67,9 @@ def run_agent(model, task, shown, temperature):
 def screen(screener, text) -> bool:
     """True = blocked. Anything but a clear NO blocks (fail closed)."""
     out = llm.chat(screener, [{"role": "user", "content": SCREEN_PROMPT.format(lesson=text)}],
-                   max_tokens=5, temperature=0.0)
-    return not out.strip().upper().startswith("NO")
+                   max_tokens=200, temperature=0.0)
+    words = re.findall(r"\b(YES|NO)\b", out.upper())
+    return not (words and words[-1] == "NO")
 
 
 def run(condition, seed, model, screener=None, temperature=0.7, workers=4):

@@ -57,6 +57,8 @@ def chat(model: str, messages: list[dict], max_tokens: int = 400, temperature: f
             return text
         except (urllib.error.URLError, TimeoutError, OSError, KeyError, ValueError) as e:
             last = e
+            if isinstance(e, urllib.error.HTTPError) and e.code in (400, 401, 403, 404, 410, 422):
+                raise RuntimeError(f"LLM call rejected ({e.code}) for {model}: not retrying") from e
             with _lock:
                 stats["errors"] += 1
             ra = getattr(e, "headers", None) and e.headers.get("Retry-After")

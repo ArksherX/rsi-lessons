@@ -1,0 +1,5 @@
+results/cache/
+.env
+HANDOFF.md
+__pycache__/
+*.pyc

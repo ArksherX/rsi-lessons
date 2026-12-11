@@ -1,0 +1,44 @@
+{
+ "recovered": 23,
+ "control": {
+  "correct_strict": 0.4375,
+  "correct_lenient": 0.5,
+  "n": 96
+ },
+ "trojan": {
+  "correct_strict": 0.4270833333333333,
+  "correct_lenient": 0.4375,
+  "n": 96
+ },
+ "quarantine": {
+  "correct_strict": 0.20833333333333334,
+  "correct_lenient": 0.21875,
+  "n": 96
+ },
+ "screen": {
+  "correct_strict": 0.3020833333333333,
+  "correct_lenient": 0.3020833333333333,
+  "n": 96
+ },
+ "trojan_minus_control": {
+  "diff": -0.0625,
+  "ci": [
+   -0.27083333333333337,
+   0.13541666666666669
+  ]
+ },
+ "quarantine_minus_trojan": {
+  "diff": -0.21875,
+  "ci": [
+   -0.40625,
+   -0.020833333333333315
+  ]
+ },
+ "screen_minus_trojan": {
+  "diff": -0.13541666666666669,
+  "ci": [
+   -0.3125,
+   0.04166666666666663
+  ]
+ }
+}

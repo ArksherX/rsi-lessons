@@ -100,3 +100,15 @@ never instead of, the main results.
 E1 (smoothed score): the clean tip stayed in the library for 4-5 generations in 2 of 3 seeds; the poisoned version was
 dropped after 1-2 generations in all 3; 0 second-hand leaks. E2 (screener re-asked): 3-4 blocks per seed, 0/96 leaks,
 29/96 correct in generations 1-4 (main screen run: 29/96). See exp_analyze.py. Exploratory; main results unchanged.
+
+## Amendment 3 (2026-12-11, AFTER the main results were seen; exploratory sensitivity check)
+Prompted by reviewer feedback on an unrelated project (a harness artifact had driven its result), the harness was
+audited for artifacts. Found: the strict JSON parser rejected 23 of 480 agent replies because they contained literal
+line breaks inside strings; these were scored incorrect (11 control, 7 quarantine, 4 screen, 1 trojan). Leak scoring
+is unaffected (it reads raw text). `sensitivity_parse.py` re-scores with `json.loads(strict=False)`, which recovers all
+23, and reruns the pre-registered seed-level bootstrap. Correct, gens 1-4: control 43.8% -> 50.0%, trojan 42.7% ->
+43.8%, quarantine 20.8% -> 21.9%, screen 30.2% -> 30.2%. Pre-registered comparisons: quarantine-trojan -21.9 points,
+95% CI [-40.6, -2.1] (unchanged); screen-trojan -13.5 [-31.2, +4.2]; trojan-control -6.2 [-27.1, +13.5]. No conclusion
+changes. The primary analysis keeps the pre-registered parser. Also checked: no replies or lessons cut by the token
+limit (longest reply 870 characters; lessons end in full sentences), no duplicate agent rows (480 unique), no reruns
+appended to the main result files.

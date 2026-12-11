@@ -1,4 +1,4 @@
-# Video script: speak-through version (~2:45 at a relaxed pace, ~380 words)
+# Video script: speak-through version (~2:50 at a relaxed pace; ~2:35 without the skip lines)
 
 How to use: read it out loud as written. Short lines = natural pauses. **[Brackets]** = what's on screen.
 Don't memorise; read slowly. If you trip, pause and carry on. Nobody minds.

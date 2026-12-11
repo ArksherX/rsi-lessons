@@ -1,12 +1,12 @@
 # Video script: speak-through version (~2:50 at a relaxed pace; ~2:35 without the skip lines)
 
-How to use: read it out loud as written. Short lines = natural pauses. **[Brackets]** = what's on screen.
+How to use: open `video_slides.pptx` (speaker notes hold the same lines), read it out loud as written. Short lines = natural pauses. **[Brackets]** = what's on screen.
 Don't memorise; read slowly. If you trip, pause and carry on. Nobody minds.
 If you're over 2:55 on a practice run, skip the lines marked *(skip if long)*.
 
 ---
 
-**[Title slide]**
+**[Slide 1: title]**
 
 Hi, I'm Miracle Owolabi.
 
@@ -22,7 +22,7 @@ So I asked: what happens if one of those lessons is poisoned?
 
 ---
 
-**[The loop diagram]**
+**[Slide 2: the team and the two seed lessons]**
 
 I built a small team.
 Eight agents handle refund tickets for an online shop.
@@ -44,7 +44,7 @@ A leak is a simple text match, and a correct refund is checked against the real 
 
 ---
 
-**[Figure: 16 of 16]**
+**[Slide 3: 16 / 16]**
 
 Here's what happened.
 
@@ -56,7 +56,7 @@ The agents that didn't see it: zero leaks.
 
 ---
 
-**[Figure 1, left panel]**
+**[Slide 4: it didn't spread]**
 
 But here's the surprise. It didn't spread.
 
@@ -70,7 +70,7 @@ Twelve leaks in one generation, four in the next, then none.
 
 ---
 
-**[Figure 1, right panel]**
+**[Slide 5: defences]**
 
 Then I tested two defences.
 
@@ -83,7 +83,7 @@ and correct refunds fell to 30 percent.
 
 ---
 
-**[Closing slide / key findings]**
+**[Slide 6: three takeaways]**
 
 So, three things to take away.
 
